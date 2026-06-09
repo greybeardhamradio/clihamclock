@@ -22,7 +22,7 @@ CLIHamClock is designed to provide amateur radio operators with a lightweight, t
 ## Platforms
 
 - Linux
-- Raspberry Pi
+- Future: Windows 10/11, MacOS
 
 ## Author
 
