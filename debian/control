@@ -1,0 +1,13 @@
+Source: clihamclock
+Section: hamradio
+Priority: optional
+Maintainer: GreyBeard Ham Radio <288056164+greybeardhamradio@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13), dh-python, python3-all, python3-setuptools
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: clihamclock
+Architecture: all
+Depends: python3, python3-pip, python3-venv
+Description: Terminal ham radio dashboard
+ CLIHamClock is a terminal-based ham radio dashboard for Linux and Raspberry Pi systems.

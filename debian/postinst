@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+
+APPDIR="/opt/clihamclock"
+VENVDIR="$APPDIR/.venv"
+
+python3 -m venv "$VENVDIR"
+"$VENVDIR/bin/python" -m pip install --upgrade pip
+"$VENVDIR/bin/python" -m pip install -r "$APPDIR/requirements.txt"
+
+exit 0

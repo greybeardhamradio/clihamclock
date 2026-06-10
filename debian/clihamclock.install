@@ -1,0 +1,4 @@
+clihamclock opt/clihamclock
+requirements.txt opt/clihamclock
+README.md usr/share/doc/clihamclock
+bin/clihamclock usr/bin

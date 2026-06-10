@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+APPDIR="/opt/clihamclock"
+VENVDIR="$APPDIR/.venv"
+
+export PYTHONPATH="$APPDIR:${PYTHONPATH:-}"
+exec "$VENVDIR/bin/python" -m clihamclock "$@"
