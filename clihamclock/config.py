@@ -12,7 +12,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass, asdict, fields
 from pathlib import Path
-import tomllib
+try:
+    import tomllib
+except ModuleNotFoundError:
+    import tomli as tomllib
 
 import tomli_w
 from platformdirs import user_config_dir
@@ -23,7 +26,7 @@ APP_NAME = "clihamclock"
 
 @dataclass(slots=True)
 class StationConfig:
-    callsign: str = "VE6TNO"
+    callsign: str = ""
     grid: str = "DO21xb"
     city: str = "Calgary"
     region: str = "AB"
